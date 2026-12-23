@@ -18,10 +18,10 @@ header{
     color: white;
     height: 10%;
     display: flex;
-    padding: 0 70px 0 50px;
+    padding: 0 70px 0 70px;
     align-items: center;
     justify-content: space-between;
-    font-size: 20px;
+    font-size: 23px;
 }
 
 header nav{
@@ -33,11 +33,65 @@ header nav{
 
 .onHead{
     display: flex;
-    gap: 30px;
+    gap: 60px;
     list-style: none;
 }
 
 .onHead li a{
     text-decoration: none;
     color: white;
+}
+
+/* Main sections */
+.home{
+    /* background-color: #2149ce; */
+    display: flex;
+    height: 650px;
+    color: white;
+    justify-content: space-between;
+}
+.home .left{
+    height: 100%;
+    width: 60%;
+    background-color: #FFF9EB;
+}
+.home .right{
+    padding: 60px;
+    height: 100%;
+    width: 40%;
+    background-color: #2149ce;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home .right div{
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding: 20px;
+}
+
+.home .right div h2{
+    font-size: 80px;
+    line-height: 70px;
+}
+
+.right div p{
+    font-size: 20px;
+    color: #7B94D8;
+    font-family: sans-serif;
+}
+
+.button{
+    color: #2149ce;
+    background-color: #FFF9E9;
+    border: none;
+    padding: 9px 32px;
+    font-family: "Bebas Neue", sans-serif;
+    cursor: pointer;
+    font-weight: 900;
+    font-size: 30px;
+    width:fit-content;
+    /* display: inline-block; */
 }
