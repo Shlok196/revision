@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
 *{
     margin: 0;
     padding: 0;
@@ -8,4 +10,34 @@ html,
 body{
     height: 100%;
     width: 100%;
+    font-family: "Bebas Neue", sans-serif;
+}
+
+header{
+    background-color: #2149ce;
+    color: white;
+    height: 10%;
+    display: flex;
+    padding: 0 70px 0 50px;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+header nav{
+    height: 100%;
+    display: flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.onHead{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.onHead li a{
+    text-decoration: none;
+    color: white;
 }
