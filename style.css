@@ -32,6 +32,10 @@ header{
     font-size: 23px;
 }
 
+h1{
+    font-size: clamp(15px, 3vw, 500px);
+}
+
 header nav{
     height: 100%;
     display: flex;
@@ -48,7 +52,19 @@ header nav{
 .onHead li a{
     text-decoration: none;
     color: white;
+    display: inline;
+    padding: 5px 8px;
+    /* border: 10px solid transparent; */
+    transition: 0.3s ease;
 }
+
+.onHead li a:hover{
+    color: #2149ce;
+    /* border-color: white; */
+    background-color: white;
+    padding: 5px 8px;
+}
+
 
 /* Main sections */
 .home{
@@ -62,7 +78,7 @@ header nav{
     height: 100%;
     width: 60%;
     background-color: #FFF9EB;
-    background-image: url(./240_F_315919556_b7J8OGH5IobzosWBmC5NOwMoP5eZLpxn.jpg);
+    background-image: url(./240_F_315919556_b7J8OGH5IobzosWBmC5NOwMoP5eZLpxn.png);
     background-repeat: no-repeat;
     background-position: 50px;
     background-size: contain;
@@ -93,6 +109,11 @@ header nav{
     font-size: 20px;
     color: #7B94D8;
     font-family: sans-serif;
+    transition: 0.3s ease;
+}
+
+.right div p:hover{
+    text-decoration: underline;
 }
 
 .button{
@@ -103,15 +124,166 @@ header nav{
     font-family: "Bebas Neue", sans-serif;
     cursor: pointer;
     font-weight: 900;
-    font-size: clamp(10px, 5vw, 30px);
+    font-size: 25px;
     /* font-size: 30px; */
     width:fit-content;
+    transition: 0.3s ease;
     /* display: inline-block; */
+}
+
+.button:hover{
+    color: white;
+    background-color: #000069;
 }
 
 /* daily section */
 
 .daily{
-    min-height: 1000px;
+    min-height: 750px;
     background-color: #F3E094;
+}
+
+.dailyDiv{
+    font-size: clamp(50px, 5vw, 100px);
+    /* background-color: red; */
+    padding: clamp(10px, 5vw, 50px);
+    text-align: center;
+}
+
+.container{
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fit, 350px);
+    gap: 2em;
+    /* justify-items: center; */
+    /* align-items: center; */
+    /* padding: 0 150px;  */
+    
+}
+
+.box{
+    /* background-color: red;    */
+    min-height: 400px;
+    transition: opacity 0.3s ease;
+    padding: 0 0 100px 0;
+    /* margin-bottom: 100px; */
+
+}
+
+.box .img1{
+    background-image: url(./Café\ Espresso\ Pour\ Over\ Marble.png);
+    width: 100%;
+    height: 80%;
+    background-size: cover;
+}
+.box .img2{
+    background-image: url(./Untitled.png);
+    width: 100%;
+    height: 80%;
+    background-size: cover;
+    background-position: center;
+}
+.box .img3{
+    background-image: url(./Untitled1.png);
+    width: 100%;
+    height: 80%;
+    background-size: cover;
+    background-position: center;
+}
+
+.box h3{
+    font-size: 65px;
+}
+
+.box p{
+    font-size: larger;
+    font-family: sans-serif;
+    /* color: #000000ae; */
+    color: black;
+    opacity: 70%;
+}
+
+.container:hover .box {
+    opacity: 30%;
+}
+
+.container .box:hover {
+    opacity: 100%;
+    border: 5px dashed black;
+}
+
+/* another section starts here  */
+
+.good{
+    min-height: 500px;
+    background-color:#2149ce;
+    display: flex;
+    color: white;
+    padding: 100px;
+    gap: 80px;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.left h4{
+    font-size: 100px;
+    line-height: 90px;
+}
+
+.left p{
+    padding: 30px 0 0 0;
+    font-family: sans-serif;
+    font-size: 25px;
+    color: #7B94D8;
+    transition: 0.3s ease-in-out;
+}
+
+.left p:hover{
+    text-decoration: underline;
+}
+
+.good .right img{
+    width: 100%;
+}
+
+.fav{
+    height: 600px;
+    padding: 50px 0 0 0;
+}
+
+.fav h5{
+    color: #2149ce;
+    font-size: 80px;
+    text-align: center;
+}
+
+.fav .grid{
+    display: grid;
+    justify-content: center;
+    padding: 10px 100px;
+    grid-template-columns: repeat(auto-fit, 600px);
+    /* gap: 5px; */
+}
+
+.fav .grid .list{
+    border-bottom: 2px solid #2149ce;
+    /* background-color: red; */
+    height: 50px;
+    margin: 2px 15px;
+    display: flex;
+    justify-content: space-between;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: larger;
+    align-items: center ;
+    /* padding: 10px; */
+    transition: 0.1s ease-in-out;
+}
+
+.fav .grid:hover .list{
+    opacity: 10%;
+}
+
+.fav .grid .list:hover{
+    opacity: 100%;
 }
